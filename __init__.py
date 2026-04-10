@@ -1,0 +1,1 @@
+"""Hello community plugin package."""

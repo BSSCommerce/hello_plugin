@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block title %}Hello Community - Agent Manager{% endblock %}
+
+{% block content %}
+<div class="max-w-4xl">
+    <div class="bg-white border border-gray-200 rounded-2xl shadow-sm p-8">
+        <h2 class="text-2xl font-bold text-gray-900">Hello Community</h2>
+        <p class="text-sm text-gray-600 mt-2">
+            This page is provided by a community plugin loaded from
+            <code class="bg-gray-100 px-1.5 py-0.5 rounded">community_plugins/</code>.
+        </p>
+
+        <div class="mt-6 space-y-3 text-sm text-gray-700 leading-6">
+            <p>
+                To develop your own plugin, create a folder with a
+                <code class="bg-gray-100 px-1.5 py-0.5 rounded">plugin.py</code>
+                file, then implement a class inheriting
+                <code class="bg-gray-100 px-1.5 py-0.5 rounded">PluginBase</code>.
+            </p>
+            <p>
+                In your plugin class, define metadata, menu items, and optional routers
+                to add new pages or APIs to Agent Manager.
+            </p>
+            <p>
+                You can also add templates and database models to extend functionality
+                safely without modifying core modules.
+            </p>
+        </div>
+    </div>
+</div>
+{% endblock %}
